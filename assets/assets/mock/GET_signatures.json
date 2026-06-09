@@ -1,0 +1,12 @@
+{
+  "data": [
+    {"id": "IMZ-1", "tip": "recete", "baslik": "e-Reçete · 2 ilaç", "hasta": "Ayşe Yılmaz", "tarih": "Bugün 14:20", "durum": "bekliyor"},
+    {"id": "IMZ-2", "tip": "muayene", "baslik": "Muayene kaydı · Dahiliye", "hasta": "Mehmet Demir", "tarih": "Bugün 13:05", "durum": "bekliyor"},
+    {"id": "IMZ-3", "tip": "epikriz", "baslik": "Epikriz raporu", "hasta": "Hasan Çelik", "tarih": "Dün 16:40", "durum": "bekliyor"},
+    {"id": "IMZ-4", "tip": "rapor", "baslik": "İstirahat raporu · 3 gün", "hasta": "Fatma Şahin", "tarih": "Dün 11:10", "durum": "bekliyor"},
+    {"id": "IMZ-5", "tip": "recete", "baslik": "e-Reçete · Kırmızı · 1 ilaç", "hasta": "Ali Korkmaz", "tarih": "Dün 09:25", "durum": "bekliyor"}
+  ],
+  "page": 0,
+  "size": 5,
+  "total": 5
+}

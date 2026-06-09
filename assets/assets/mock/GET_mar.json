@@ -1,0 +1,15 @@
+{
+  "data": [
+    {"id": "A-1", "hastaId": "P-24091", "hastaAd": "Ayşe Yılmaz", "ilac": "Parol 500 mg Tablet", "doz": "1x1 tablet", "saat": "08:00", "durum": "verildi"},
+    {"id": "A-2", "hastaId": "P-24091", "hastaAd": "Ayşe Yılmaz", "ilac": "Augmentin 1 g Tablet", "doz": "1x1 tablet", "saat": "08:00", "durum": "verildi"},
+    {"id": "A-3", "hastaId": "P-24092", "hastaAd": "Mehmet Demir", "ilac": "Concor 5 mg Tablet", "doz": "1x1 tablet", "saat": "08:00", "durum": "bekliyor"},
+    {"id": "A-4", "hastaId": "P-24100", "hastaAd": "Burak Yıldız", "ilac": "Tazocin 4.5 g", "doz": "1x1 flakon", "saat": "08:00", "durum": "atlandi"},
+    {"id": "A-5", "hastaId": "P-24091", "hastaAd": "Ayşe Yılmaz", "ilac": "Serum Fizyolojik %0.9", "doz": "500 mL infüzyon", "saat": "12:00", "durum": "bekliyor"},
+    {"id": "A-6", "hastaId": "P-24092", "hastaAd": "Mehmet Demir", "ilac": "Lasix 40 mg", "doz": "1x1 ampul", "saat": "12:00", "durum": "bekliyor"},
+    {"id": "A-7", "hastaId": "P-24093", "hastaAd": "Zeynep Kaya", "ilac": "Rocephin 1 g", "doz": "1x1 flakon", "saat": "16:00", "durum": "bekliyor"},
+    {"id": "A-8", "hastaId": "P-24091", "hastaAd": "Ayşe Yılmaz", "ilac": "Pantpas 40 mg", "doz": "1x1 ampul", "saat": "20:00", "durum": "bekliyor"}
+  ],
+  "page": 0,
+  "size": 50,
+  "total": 8
+}

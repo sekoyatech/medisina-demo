@@ -1,0 +1,18 @@
+{
+  "id": "P-24096",
+  "tc": "1199*****62",
+  "ad": "Mustafa Arslan",
+  "cinsiyet": "E",
+  "yas": 36,
+  "durum": "tamamlandi",
+  "oncelik": "normal",
+  "brans": "Ortopedi",
+  "kanGrubu": "A Rh-",
+  "alerjiler": [],
+  "sonVital": {"olcumZamani": "2026-06-02T11:20:00Z", "ta": "124/78", "nabiz": 70, "ates": 36.6, "sat": 99, "solunum": 15},
+  "tanilar": [],
+  "vitalGecmisi": [
+    {"olcumZamani": "2026-06-02T11:20:00Z", "ta": "124/78", "nabiz": 70, "ates": 36.6, "sat": 99, "solunum": 15},
+    {"olcumZamani": "2026-06-02T07:20:00Z", "ta": "126/80", "nabiz": 74, "ates": 36.7, "sat": 98, "solunum": 16}
+  ]
+}

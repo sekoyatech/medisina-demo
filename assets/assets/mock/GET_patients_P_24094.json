@@ -1,0 +1,52 @@
+{
+  "id": "P-24094",
+  "tc": "3322*****77",
+  "ad": "Hasan Çelik",
+  "cinsiyet": "E",
+  "yas": 66,
+  "durum": "yatis",
+  "oncelik": "yuksek",
+  "brans": "Dahiliye",
+  "kanGrubu": "AB Rh+",
+  "alerjiler": [],
+  "sonVital": {"olcumZamani": "2026-06-02T09:00:00Z", "ta": "152/88", "nabiz": 72, "ates": 36.5, "sat": 96, "solunum": 18},
+  "tanilar": [
+    {"kod": "E78.5", "ad": "Hiperlipidemi, tanımlanmamış"},
+    {"kod": "K29.7", "ad": "Gastrit, tanımlanmamış"}
+  ],
+  "vitalGecmisi": [
+    {"olcumZamani": "2026-06-02T09:00:00Z", "ta": "152/88", "nabiz": 72, "ates": 36.5, "sat": 96, "solunum": 18},
+    {"olcumZamani": "2026-06-02T05:00:00Z", "ta": "158/90", "nabiz": 76, "ates": 36.6, "sat": 95, "solunum": 18},
+    {"olcumZamani": "2026-06-02T01:00:00Z", "ta": "149/86", "nabiz": 70, "ates": 36.4, "sat": 96, "solunum": 17}
+  ],
+  "tetkikler": [
+    {
+      "ad": "HbA1c",
+      "tip": "lab",
+      "istemZamani": "2026-06-02T07:15:00Z",
+      "durum": "sonuclandi",
+      "satirlar": [
+        {"parametre": "HbA1c", "deger": "8.4", "birim": "%", "referans": "4.0–6.0", "bayrak": "H"}
+      ]
+    },
+    {
+      "ad": "Lipid Profili",
+      "tip": "lab",
+      "istemZamani": "2026-06-02T07:15:00Z",
+      "durum": "sonuclandi",
+      "satirlar": [
+        {"parametre": "Total Kolesterol", "deger": "248", "birim": "mg/dL", "referans": "<200", "bayrak": "H"},
+        {"parametre": "LDL", "deger": "172", "birim": "mg/dL", "referans": "<130", "bayrak": "H"},
+        {"parametre": "HDL", "deger": "34", "birim": "mg/dL", "referans": ">40", "bayrak": "L"},
+        {"parametre": "Trigliserid", "deger": "210", "birim": "mg/dL", "referans": "<150", "bayrak": "H"}
+      ]
+    },
+    {
+      "ad": "Gastroskopik Biyopsi",
+      "tip": "patoloji",
+      "istemZamani": "2026-05-28T11:00:00Z",
+      "durum": "sonuclandi",
+      "rapor": "MAKROSKOPİ: Antrumdan alınan 3 adet doku parçası. MİKROSKOPİ: Kronik aktif gastrit, Helicobacter pylori pozitif. SONUÇ: Malignite bulgusu yoktur."
+    }
+  ]
+}

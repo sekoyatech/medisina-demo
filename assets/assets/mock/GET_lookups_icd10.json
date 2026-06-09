@@ -1,0 +1,17 @@
+[
+  { "kod": "J06.9", "ad": "Akut üst solunum yolu enfeksiyonu, tanımlanmamış" },
+  { "kod": "J20.9", "ad": "Akut bronşit, tanımlanmamış" },
+  { "kod": "J45.9", "ad": "Astım, tanımlanmamış" },
+  { "kod": "I10", "ad": "Esansiyel (primer) hipertansiyon" },
+  { "kod": "I25.1", "ad": "Aterosklerotik kalp hastalığı" },
+  { "kod": "E11.9", "ad": "Tip 2 diabetes mellitus, komplikasyonsuz" },
+  { "kod": "E78.5", "ad": "Hiperlipidemi, tanımlanmamış" },
+  { "kod": "K29.7", "ad": "Gastrit, tanımlanmamış" },
+  { "kod": "K21.9", "ad": "Gastroözofageal reflü hastalığı" },
+  { "kod": "N39.0", "ad": "İdrar yolu enfeksiyonu, yeri tanımlanmamış" },
+  { "kod": "M54.5", "ad": "Bel ağrısı" },
+  { "kod": "G43.9", "ad": "Migren, tanımlanmamış" },
+  { "kod": "R51", "ad": "Baş ağrısı" },
+  { "kod": "R10.4", "ad": "Karın ağrısı, diğer ve tanımlanmamış" },
+  { "kod": "Z00.0", "ad": "Genel tıbbi muayene" }
+]

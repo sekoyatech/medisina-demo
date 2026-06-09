@@ -1,0 +1,60 @@
+{
+  "id": "P-24100",
+  "tc": "6611*****58",
+  "ad": "Burak Yıldız",
+  "cinsiyet": "E",
+  "yas": 48,
+  "durum": "bekliyor",
+  "oncelik": "acil",
+  "brans": "Acil",
+  "kanGrubu": "AB Rh-",
+  "alerjiler": ["Sülfa"],
+  "sonVital": {"olcumZamani": "2026-06-02T11:58:00Z", "ta": "90/55", "nabiz": 122, "ates": 38.9, "sat": 91, "solunum": 26},
+  "tanilar": [
+    {"kod": "R10.4", "ad": "Diğer ve tanımlanmamış karın ağrısı"},
+    {"kod": "R50.9", "ad": "Ateş, tanımlanmamış"}
+  ],
+  "vitalGecmisi": [
+    {"olcumZamani": "2026-06-02T11:58:00Z", "ta": "90/55", "nabiz": 122, "ates": 38.9, "sat": 91, "solunum": 26},
+    {"olcumZamani": "2026-06-02T11:28:00Z", "ta": "94/58", "nabiz": 118, "ates": 38.6, "sat": 92, "solunum": 25},
+    {"olcumZamani": "2026-06-02T10:58:00Z", "ta": "100/62", "nabiz": 110, "ates": 38.2, "sat": 93, "solunum": 23}
+  ],
+  "tetkikler": [
+    {
+      "ad": "Tam Kan Sayımı",
+      "tip": "lab",
+      "istemZamani": "2026-06-02T11:35:00Z",
+      "durum": "sonuclandi",
+      "satirlar": [
+        {"parametre": "WBC", "deger": "18.6", "birim": "10³/µL", "referans": "4.0–10.5", "bayrak": "H"},
+        {"parametre": "Nötrofil", "deger": "88", "birim": "%", "referans": "40–70", "bayrak": "H"},
+        {"parametre": "Hemoglobin", "deger": "11.2", "birim": "g/dL", "referans": "13.5–17.5", "bayrak": "L"}
+      ]
+    },
+    {
+      "ad": "Arteriyel Kan Gazı",
+      "tip": "lab",
+      "istemZamani": "2026-06-02T11:40:00Z",
+      "durum": "sonuclandi",
+      "satirlar": [
+        {"parametre": "pH", "deger": "7.28", "birim": "", "referans": "7.35–7.45", "bayrak": "L"},
+        {"parametre": "Laktat", "deger": "4.2", "birim": "mmol/L", "referans": "0.5–2.2", "bayrak": "H"},
+        {"parametre": "HCO₃", "deger": "16", "birim": "mmol/L", "referans": "22–26", "bayrak": "L"}
+      ]
+    },
+    {
+      "ad": "Batın BT",
+      "tip": "radyoloji",
+      "istemZamani": "2026-06-02T11:50:00Z",
+      "durum": "bekliyor"
+    }
+  ],
+  "ilaclar": [
+    {"ad": "Tazocin 4.5 g", "doz": "3x1 flakon", "yol": "iv", "tip": "duzenli", "saatler": ["08:00", "16:00", "24:00"]},
+    {"ad": "Ringer Laktat", "doz": "1000 mL bolus", "yol": "iv", "tip": "infuzyon", "saatler": ["12:00"]},
+    {"ad": "Adrenalin", "doz": "Gerektiğinde (resüsitasyon)", "yol": "iv", "tip": "prn"}
+  ],
+  "notlar": [
+    {"id": "N-24100-1", "yazar": "Dr. Ali Kaya", "tip": "muayene", "zaman": "2026-06-02T11:40:00Z", "metin": "Sepsis ön tanısı: laktat 4.2, hipotansif. Sıvı resüsitasyonu + geniş spektrumlu antibiyotik başlandı. Yoğun bakım konsültasyonu istendi."}
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "token": "mock-jwt-klinisyen",
+  "role": "klinisyen",
+  "displayName": "Dr. Ali Kaya"
+}

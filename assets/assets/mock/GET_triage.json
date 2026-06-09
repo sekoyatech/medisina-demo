@@ -1,0 +1,19 @@
+{
+  "kategoriler": [
+    {"seviye": "kirmizi", "sayi": 3},
+    {"seviye": "sari", "sayi": 6},
+    {"seviye": "yesil", "sayi": 5}
+  ],
+  "yataklar": [
+    {"no": "M-01", "durum": "bos"},
+    {"no": "M-02", "durum": "dolu", "hastaAd": "Burak Yıldız", "sikayet": "Göğüs ağrısı", "giris": "14:12", "seviye": "kirmizi"},
+    {"no": "M-03", "durum": "dolu", "hastaAd": "Hasan Çelik", "sikayet": "Nefes darlığı", "giris": "13:48", "seviye": "sari"},
+    {"no": "M-04", "durum": "bos"},
+    {"no": "M-05", "durum": "temizlikte"},
+    {"no": "M-06", "durum": "dolu", "hastaAd": "Ayşe Yılmaz", "sikayet": "Trafik kazası — travma", "giris": "15:02", "seviye": "kirmizi"},
+    {"no": "M-07", "durum": "dolu", "hastaAd": "Mehmet Demir", "sikayet": "Karın ağrısı", "giris": "12:30", "seviye": "yesil"},
+    {"no": "M-08", "durum": "dolu", "hastaAd": "Fatma Şahin", "sikayet": "Baş dönmesi", "giris": "14:55", "seviye": "sari"},
+    {"no": "M-09", "durum": "bos"},
+    {"no": "M-10", "durum": "dolu", "hastaAd": "Ali Korkmaz", "sikayet": "Alerjik reaksiyon", "giris": "15:20", "seviye": "sari"}
+  ]
+}

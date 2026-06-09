@@ -1,0 +1,19 @@
+[
+  {"kod": "LAB-001", "ad": "Tam Kan Sayımı", "tip": "lab"},
+  {"kod": "LAB-002", "ad": "Biyokimya Paneli", "tip": "lab"},
+  {"kod": "LAB-003", "ad": "Lipid Profili", "tip": "lab"},
+  {"kod": "LAB-004", "ad": "İdrar Tahlili", "tip": "lab"},
+  {"kod": "LAB-005", "ad": "HbA1c", "tip": "lab"},
+  {"kod": "LAB-006", "ad": "TSH · sT3 · sT4", "tip": "lab"},
+  {"kod": "LAB-007", "ad": "CRP", "tip": "lab"},
+  {"kod": "LAB-008", "ad": "INR · PT-aPTT", "tip": "lab"},
+  {"kod": "RAD-001", "ad": "Akciğer Grafisi", "tip": "radyoloji"},
+  {"kod": "RAD-002", "ad": "Batın USG", "tip": "radyoloji"},
+  {"kod": "RAD-003", "ad": "Batın BT", "tip": "radyoloji", "provizyonGerekli": true},
+  {"kod": "RAD-004", "ad": "Beyin MR", "tip": "radyoloji", "provizyonGerekli": true},
+  {"kod": "RAD-005", "ad": "Mammografi", "tip": "radyoloji"},
+  {"kod": "KAR-001", "ad": "EKG", "tip": "kardiyoloji"},
+  {"kod": "KAR-002", "ad": "Ekokardiyografi", "tip": "kardiyoloji", "provizyonGerekli": true},
+  {"kod": "KAR-003", "ad": "Holter (24 sa)", "tip": "kardiyoloji"},
+  {"kod": "KAR-004", "ad": "Efor Testi", "tip": "kardiyoloji"}
+]

@@ -1,0 +1,15 @@
+{
+  "data": [
+    {"id": "O-1", "tip": "ilac", "ad": "İnsülin Lispro 10 IU SC", "doktor": "Dr. Ali Kaya", "zaman": "Bugün 07:42", "aktif": true},
+    {"id": "O-2", "tip": "ilac", "ad": "Pantoprazol 40 mg IV", "doktor": "Dr. Ali Kaya", "zaman": "Bugün 07:42", "aktif": true},
+    {"id": "O-3", "tip": "tetkik", "ad": "Kan Gazı · Acil", "doktor": "Dr. Banu Aydın", "zaman": "11:48", "aktif": true},
+    {"id": "O-4", "tip": "sivi", "ad": "%0.9 NaCl 1000 ml / 24 sa", "doktor": "Dr. Ali Kaya", "zaman": "Bugün 08:00", "aktif": true},
+    {"id": "O-5", "tip": "radyoloji", "ad": "Akciğer Grafisi PA", "doktor": "Dr. Ali Kaya", "zaman": "Dün 16:15", "aktif": false},
+    {"id": "O-6", "tip": "diyet", "ad": "Diyabet diyeti, 1500 kcal", "doktor": "Dr. Banu Aydın", "zaman": "Dün 14:00", "aktif": true},
+    {"id": "O-7", "tip": "mobilizasyon", "ad": "Yatak içi mobilizasyon", "doktor": "Dr. Ali Kaya", "zaman": "Dün 14:00", "aktif": true},
+    {"id": "O-8", "tip": "konsultasyon", "ad": "Kardiyoloji konsültasyonu", "doktor": "Dr. Banu Aydın", "zaman": "Dün 10:30", "aktif": true}
+  ],
+  "page": 0,
+  "size": 8,
+  "total": 8
+}

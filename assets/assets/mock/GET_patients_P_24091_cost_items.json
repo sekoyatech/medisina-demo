@@ -1,0 +1,11 @@
+{
+  "data": [
+    {"id": "K-1001", "hastaId": "P-24091", "tarih": "2026-05-12", "aciklama": "Dahiliye Muayenesi", "tip": "muayene", "tutar": 350.00},
+    {"id": "K-1002", "hastaId": "P-24091", "tarih": "2026-05-12", "aciklama": "Tam Kan Sayımı", "tip": "tetkik", "tutar": 180.00},
+    {"id": "K-1003", "hastaId": "P-24091", "tarih": "2026-05-12", "aciklama": "Parol 500 mg Tablet", "tip": "ilac", "tutar": 28.50},
+    {"id": "K-1004", "hastaId": "P-24091", "tarih": "2026-05-12", "aciklama": "Enjektör 10cc", "tip": "sarf", "tutar": 12.00},
+    {"id": "K-1005", "hastaId": "P-24091", "tarih": "2026-05-13", "aciklama": "Yatış (1 gün)", "tip": "yatis", "tutar": 400.00},
+    {"id": "K-1006", "hastaId": "P-24091", "tarih": "2026-05-13", "aciklama": "Küçük Operasyon", "tip": "operasyon", "tutar": 129.50}
+  ],
+  "total": 6
+}

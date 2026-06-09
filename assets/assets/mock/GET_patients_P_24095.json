@@ -1,0 +1,24 @@
+{
+  "id": "P-24095",
+  "tc": "7788*****41",
+  "ad": "Elif Şahin",
+  "cinsiyet": "K",
+  "yas": 10,
+  "durum": "bekliyor",
+  "oncelik": "normal",
+  "brans": "Çocuk",
+  "kanGrubu": "0 Rh-",
+  "alerjiler": [],
+  "sonVital": {"olcumZamani": "2026-06-02T10:05:00Z", "ta": "100/65", "nabiz": 96, "ates": 38.2, "sat": 98, "solunum": 22},
+  "tanilar": [
+    {"kod": "J02.9", "ad": "Akut farenjit, tanımlanmamış"}
+  ],
+  "vitalGecmisi": [
+    {"olcumZamani": "2026-06-02T10:05:00Z", "ta": "100/65", "nabiz": 96, "ates": 38.2, "sat": 98, "solunum": 22},
+    {"olcumZamani": "2026-06-02T06:05:00Z", "ta": "98/62", "nabiz": 100, "ates": 38.6, "sat": 97, "solunum": 24}
+  ],
+  "tetkikler": [
+    {"ad": "Boğaz Kültürü", "tip": "lab", "istemZamani": "2026-06-02T10:10:00Z", "durum": "bekliyor"},
+    {"ad": "Hızlı Strep Testi", "tip": "lab", "istemZamani": "2026-06-02T10:10:00Z", "durum": "bekliyor"}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "P-24099",
+  "tc": "2233*****14",
+  "ad": "Selin Doğan",
+  "cinsiyet": "K",
+  "yas": 45,
+  "durum": "tamamlandi",
+  "oncelik": "normal",
+  "brans": "Dermatoloji",
+  "kanGrubu": "0 Rh+",
+  "alerjiler": [],
+  "tanilar": [
+    {"kod": "L20.9", "ad": "Atopik dermatit, tanımlanmamış"}
+  ]
+}

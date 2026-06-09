@@ -1,0 +1,34 @@
+{
+  "aktifMuayene": {
+    "hastaId": "P-24092",
+    "ad": "Mehmet Demir",
+    "yas": 53,
+    "cinsiyet": "E",
+    "sgk": "SSK",
+    "sikayet": "Göğüs ağrısı, nefes darlığı",
+    "suresi": "04:32"
+  },
+  "istatistikler": [
+    {"etiket": "Bugünkü Hasta", "deger": "24", "vurgu": "normal"},
+    {"etiket": "Bekleyen", "deger": "7", "vurgu": "uyari"},
+    {"etiket": "Muayenede", "deger": "3", "vurgu": "normal"},
+    {"etiket": "Acil", "deger": "2", "vurgu": "kritik"}
+  ],
+  "yaklasanGorevler": [
+    {"saat": "11:45", "tip": "ilac", "baslik": "İnsülin Lispro 10 IU SC", "hasta": "Hasan Çelik", "oda": "202"},
+    {"saat": "11:45", "tip": "vital", "baslik": "Vital ölçümü", "hasta": "Zeynep Kaya", "oda": "201-A"},
+    {"saat": "12:00", "tip": "ilac", "baslik": "Pantoprazol 40 mg IV", "hasta": "Hasan Çelik", "oda": "202"},
+    {"saat": "12:00", "tip": "ilac", "baslik": "Seftriakson 1 g IV", "hasta": "Ali Aydın", "oda": "402"},
+    {"saat": "12:00", "tip": "vital", "baslik": "Vital ölçümü", "hasta": "Ali Aydın", "oda": "402"},
+    {"saat": "12:00", "tip": "pansuman", "baslik": "Pansuman değişimi", "hasta": "Zeynep Kaya", "oda": "201-A"},
+    {"saat": "12:00", "tip": "ilac", "baslik": "Aspirin 100 mg PO", "hasta": "Hasan Çelik", "oda": "202"},
+    {"saat": "12:30", "tip": "vizit", "baslik": "Doktor viziti", "hasta": "Tüm yatan hastalar", "oda": "Servis"}
+  ],
+  "siradakiHastalar": [
+    {"sira": 1, "hastaId": "P-24091", "ad": "Ayşe Yılmaz", "yas": 41, "cinsiyet": "K", "sikayet": "Karın ağrısı, bulantı", "randevu": "09:00", "durum": "bekliyor", "oncelik": "normal"},
+    {"sira": 2, "hastaId": "P-24100", "ad": "Burak Yıldız", "yas": 48, "cinsiyet": "E", "sikayet": "Yüksek ateş, halsizlik", "randevu": "09:10", "durum": "bekliyor", "oncelik": "acil"},
+    {"sira": 3, "hastaId": "P-24092", "ad": "Mehmet Demir", "yas": 53, "cinsiyet": "E", "sikayet": "Göğüs ağrısı", "randevu": "09:15", "durum": "muayenede", "oncelik": "yuksek"},
+    {"sira": 4, "hastaId": "P-24095", "ad": "Elif Şahin", "yas": 10, "cinsiyet": "K", "sikayet": "Boğaz ağrısı, ateş", "randevu": "09:30", "durum": "bekliyor", "oncelik": "normal"},
+    {"sira": 5, "hastaId": "P-24097", "ad": "Fatma Öztürk", "yas": 70, "cinsiyet": "K", "sikayet": "Görme bulanıklığı", "randevu": "10:00", "durum": "muayenede", "oncelik": "yuksek"}
+  ]
+}

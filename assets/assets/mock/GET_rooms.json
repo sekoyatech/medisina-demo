@@ -1,0 +1,29 @@
+{
+  "katlar": [
+    {
+      "kat": "2. Kat — Dahiliye",
+      "odalar": [
+        {"no": "201-A", "tip": "tek", "durum": "dolu", "hasta": "Zeynep Kaya"},
+        {"no": "201-B", "tip": "cift", "durum": "bos"},
+        {"no": "202", "tip": "vip", "durum": "dolu", "hasta": "Hasan Çelik"},
+        {"no": "203", "tip": "cift", "durum": "temizlikte"},
+        {"no": "204", "tip": "tek", "durum": "bakim"}
+      ]
+    },
+    {
+      "kat": "3. Kat — Kardiyoloji",
+      "odalar": [
+        {"no": "301-A", "tip": "tek", "durum": "bos"},
+        {"no": "301-B", "tip": "cift", "durum": "bos"},
+        {"no": "302", "tip": "vip", "durum": "bos"}
+      ]
+    },
+    {
+      "kat": "4. Kat — Cerrahi",
+      "odalar": [
+        {"no": "401", "tip": "tek", "durum": "temizlikte"},
+        {"no": "402", "tip": "cift", "durum": "dolu", "hasta": "Ali Aydın"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "data": [
+    {"id":"P-24091","tc":"1234*****12","ad":"Ayşe Yılmaz","cinsiyet":"K","yas":41,"durum":"bekliyor","oncelik":"normal","brans":"Dahiliye","kanGrubu":"A Rh+","alerjiler":["Penisilin"]},
+    {"id":"P-24092","tc":"9876*****88","ad":"Mehmet Demir","cinsiyet":"E","yas":53,"durum":"muayenede","oncelik":"yuksek","brans":"Kardiyoloji","kanGrubu":"0 Rh+","alerjiler":[]},
+    {"id":"P-24093","tc":"5544*****03","ad":"Zeynep Kaya","cinsiyet":"K","yas":27,"durum":"yatis","oncelik":"normal","brans":"Kadın Doğum","kanGrubu":"B Rh-","alerjiler":["Aspirin"]},
+    {"id":"P-24094","tc":"3322*****77","ad":"Hasan Çelik","cinsiyet":"E","yas":66,"durum":"yatis","oncelik":"yuksek","brans":"Dahiliye","kanGrubu":"AB Rh+","alerjiler":[]},
+    {"id":"P-24095","tc":"7788*****41","ad":"Elif Şahin","cinsiyet":"K","yas":10,"durum":"bekliyor","oncelik":"normal","brans":"Çocuk","kanGrubu":"0 Rh-","alerjiler":[]},
+    {"id":"P-24096","tc":"1199*****62","ad":"Mustafa Arslan","cinsiyet":"E","yas":36,"durum":"tamamlandi","oncelik":"normal","brans":"Ortopedi","kanGrubu":"A Rh-","alerjiler":[]},
+    {"id":"P-24097","tc":"4455*****29","ad":"Fatma Öztürk","cinsiyet":"K","yas":70,"durum":"muayenede","oncelik":"yuksek","brans":"Göz","kanGrubu":"B Rh+","alerjiler":["İyot"]},
+    {"id":"P-24098","tc":"8877*****90","ad":"Ali Aydın","cinsiyet":"E","yas":31,"durum":"yatis","oncelik":"normal","brans":"KBB","kanGrubu":"A Rh+","alerjiler":[]},
+    {"id":"P-24099","tc":"2233*****14","ad":"Selin Doğan","cinsiyet":"K","yas":45,"durum":"tamamlandi","oncelik":"normal","brans":"Dermatoloji","kanGrubu":"0 Rh+","alerjiler":[]},
+    {"id":"P-24100","tc":"6611*****58","ad":"Burak Yıldız","cinsiyet":"E","yas":48,"durum":"bekliyor","oncelik":"acil","brans":"Acil","kanGrubu":"AB Rh-","alerjiler":["Sülfa"]}
+  ],
+  "page": 0,
+  "size": 20,
+  "total": 10
+}

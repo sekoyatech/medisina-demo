@@ -1,0 +1,20 @@
+{
+  "id": "R-5001",
+  "patientId": "P-24091",
+  "ad": "Tam Kan Sayımı",
+  "tip": "lab",
+  "durum": "sonuclandi",
+  "istemZamani": "2026-06-02T08:30:00Z",
+  "cihaz": "Sysmex XN-1000",
+  "teknisyen": "Uz. Dr. Hatice Yılmaz",
+  "yorum": "Lenfosit oranı hafif düşük. Klinik korelasyon önerilir.",
+  "gorundu": true,
+  "satirlar": [
+    {"parametre": "WBC", "deger": "12.4", "birim": "10³/µL", "referans": "4.0–10.5", "bayrak": "H"},
+    {"parametre": "Trombosit", "deger": "95", "birim": "10³/µL", "referans": "150–400", "bayrak": "L"}
+  ],
+  "trend": [
+    {"etiket": "19.05", "deger": 10.6},
+    {"etiket": "02.06", "deger": 12.4}
+  ]
+}

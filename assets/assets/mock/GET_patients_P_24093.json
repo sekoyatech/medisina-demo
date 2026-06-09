@@ -1,0 +1,53 @@
+{
+  "id": "P-24093",
+  "tc": "5544*****03",
+  "ad": "Zeynep Kaya",
+  "cinsiyet": "K",
+  "yas": 27,
+  "durum": "yatis",
+  "oncelik": "normal",
+  "brans": "Kadın Doğum",
+  "kanGrubu": "B Rh-",
+  "alerjiler": ["Aspirin"],
+  "sonVital": {"olcumZamani": "2026-06-02T07:30:00Z", "ta": "118/72", "nabiz": 84, "ates": 36.9, "sat": 99, "solunum": 17},
+  "tanilar": [
+    {"kod": "N39.0", "ad": "İdrar yolu enfeksiyonu, bölge tanımlanmamış"}
+  ],
+  "vitalGecmisi": [
+    {"olcumZamani": "2026-06-02T07:30:00Z", "ta": "118/72", "nabiz": 84, "ates": 36.9, "sat": 99, "solunum": 17},
+    {"olcumZamani": "2026-06-02T03:30:00Z", "ta": "120/74", "nabiz": 88, "ates": 37.0, "sat": 98, "solunum": 18},
+    {"olcumZamani": "2026-06-01T23:30:00Z", "ta": "116/70", "nabiz": 80, "ates": 36.8, "sat": 99, "solunum": 16}
+  ],
+  "tetkikler": [
+    {
+      "ad": "İdrar Tahlili",
+      "tip": "lab",
+      "istemZamani": "2026-06-02T06:20:00Z",
+      "durum": "sonuclandi",
+      "satirlar": [
+        {"parametre": "Lökosit (idrar)", "deger": "Bol", "birim": "", "referans": "Negatif", "bayrak": "H"},
+        {"parametre": "Nitrit", "deger": "Pozitif", "birim": "", "referans": "Negatif", "bayrak": "H"},
+        {"parametre": "Protein", "deger": "Eser", "birim": "", "referans": "Negatif", "bayrak": ""},
+        {"parametre": "pH", "deger": "6.0", "birim": "", "referans": "4.5–8.0", "bayrak": ""}
+      ]
+    },
+    {
+      "ad": "Üriner Sistem USG",
+      "tip": "radyoloji",
+      "istemZamani": "2026-06-02T05:00:00Z",
+      "durum": "sonuclandi",
+      "rapor": "Her iki böbrek normal boyut ve ekojenitede. Toplayıcı sistemde dilatasyon yok. Mesane duvarı düzenli. Taş veya kitle izlenmedi."
+    },
+    {
+      "ad": "İdrar Kültürü",
+      "tip": "lab",
+      "istemZamani": "2026-06-02T06:20:00Z",
+      "durum": "bekliyor"
+    }
+  ],
+  "ilaclar": [
+    {"ad": "Rocephin 1 g", "doz": "1x1 flakon", "yol": "iv", "tip": "duzenli", "saatler": ["10:00"]},
+    {"ad": "Serum Fizyolojik %0.9", "doz": "1000 mL / 24 saat", "yol": "iv", "tip": "infuzyon", "saatler": ["08:00", "20:00"]},
+    {"ad": "Buscopan", "doz": "Gerektiğinde (ağrı)", "yol": "iv", "tip": "prn"}
+  ]
+}

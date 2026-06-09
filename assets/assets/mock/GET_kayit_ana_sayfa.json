@@ -1,0 +1,16 @@
+{
+  "istatistikler": [
+    {"etiket": "Bugün", "deger": "38", "altMetin": "↑ 6 dün", "tonu": "marka"},
+    {"etiket": "Yatış", "deger": "2", "altMetin": "Onayda", "tonu": "uyari"},
+    {"etiket": "Taburcu", "deger": "3", "altMetin": "14.8K ₺", "tonu": "basari"},
+    {"etiket": "Acil", "deger": "11", "altMetin": "2 kırmızı", "tonu": "tehlike"}
+  ],
+  "yatisBasvurulari": [
+    {"id": "Y-1047", "ad": "Ayten Yıldız", "brans": "Dahiliye", "oda": "211-B", "sgk": "Emekli", "doktor": "Dr. Banu Aydın"},
+    {"id": "Y-1048", "ad": "Çağrı Sarı", "brans": "Ortopedi", "oda": "403-A", "sgk": "SSK", "doktor": "Dr. Mehmet Ay"}
+  ],
+  "bekleyenTahsilatlar": [
+    {"id": "P-24092", "ad": "Mehmet Demir", "tutar": 1480, "sgk": "SSK"},
+    {"id": "P-24097", "ad": "Fatma Öztürk", "tutar": 3260.5, "sgk": "Özel"}
+  ]
+}

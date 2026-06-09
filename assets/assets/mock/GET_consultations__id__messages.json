@@ -1,0 +1,12 @@
+{
+  "data": [
+    {"id": 1, "from": "Dr. Ali Kaya", "me": true, "text": "Merhaba, hipertansif hastada kreatinin yükselmesi var. GFR hesabı ve böbrek yetmezliği açısından değerlendirme rica ederim.", "time": "14:05"},
+    {"id": 2, "from": "Dr. M. Polat", "me": false, "text": "Merhaba Ahmet bey, hastayı değerlendirdim. GFR 38 ml/dk, evre 3b KBH ile uyumlu.", "time": "14:12"},
+    {"id": 3, "from": "Dr. M. Polat", "me": false, "text": "Nefrotoksik ilaçları (NSAİİ, aminoglikozid) kesin, hidrasyonu optimize edin.", "time": "14:13"},
+    {"id": 4, "from": "Dr. Ali Kaya", "me": true, "text": "Teşekkürler, hidrasyona başladık ve NSAİİ kesildi.", "time": "14:18"},
+    {"id": 5, "from": "Dr. M. Polat", "me": false, "text": "48 saat sonra kontrol kreatinin ile tekrar değerlendirelim. Gerekirse nefroloji yatışı planlarız.", "time": "14:20"}
+  ],
+  "page": 0,
+  "size": 20,
+  "total": 5
+}

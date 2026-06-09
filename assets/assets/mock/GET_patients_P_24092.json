@@ -1,0 +1,67 @@
+{
+  "id": "P-24092",
+  "tc": "9876*****88",
+  "ad": "Mehmet Demir",
+  "cinsiyet": "E",
+  "yas": 53,
+  "durum": "muayenede",
+  "oncelik": "yuksek",
+  "brans": "Kardiyoloji",
+  "kanGrubu": "0 Rh+",
+  "alerjiler": [],
+  "sonVital": {"olcumZamani": "2026-06-02T08:45:00Z", "ta": "148/95", "nabiz": 108, "ates": 36.6, "sat": 95, "solunum": 20},
+  "tanilar": [
+    {"kod": "I25.1", "ad": "Aterosklerotik kalp hastalığı"},
+    {"kod": "I50.9", "ad": "Kalp yetmezliği, tanımlanmamış"},
+    {"kod": "E78.5", "ad": "Hiperlipidemi, tanımlanmamış"}
+  ],
+  "vitalGecmisi": [
+    {"olcumZamani": "2026-06-02T08:45:00Z", "ta": "148/95", "nabiz": 108, "ates": 36.6, "sat": 95, "solunum": 20},
+    {"olcumZamani": "2026-06-02T04:00:00Z", "ta": "152/98", "nabiz": 112, "ates": 36.7, "sat": 94, "solunum": 21},
+    {"olcumZamani": "2026-06-02T00:00:00Z", "ta": "145/92", "nabiz": 104, "ates": 36.5, "sat": 95, "solunum": 19}
+  ],
+  "tetkikler": [
+    {
+      "ad": "Kardiyak Belirteçler",
+      "tip": "lab",
+      "istemZamani": "2026-06-02T05:30:00Z",
+      "durum": "sonuclandi",
+      "satirlar": [
+        {"parametre": "Troponin I", "deger": "0.42", "birim": "ng/mL", "referans": "<0.04", "bayrak": "H"},
+        {"parametre": "CK-MB", "deger": "8.1", "birim": "ng/mL", "referans": "0–4.9", "bayrak": "H"},
+        {"parametre": "NT-proBNP", "deger": "1240", "birim": "pg/mL", "referans": "<125", "bayrak": "H"}
+      ]
+    },
+    {
+      "ad": "Ekokardiyografi",
+      "tip": "kardiyoloji",
+      "istemZamani": "2026-06-02T04:10:00Z",
+      "durum": "sonuclandi",
+      "rapor": "Sol ventrikül sistolik fonksiyonu hafif azalmış (EF %48). Hafif mitral yetmezlik. İnferior duvarda hareket kusuru izlendi."
+    },
+    {
+      "ad": "EKG",
+      "tip": "kardiyoloji",
+      "istemZamani": "2026-06-02T03:45:00Z",
+      "durum": "sonuclandi",
+      "rapor": "Sinüs taşikardisi, hız 104/dk. İnferior derivasyonlarda ST depresyonu mevcut."
+    },
+    {
+      "ad": "Lipid Profili",
+      "tip": "lab",
+      "istemZamani": "2026-06-02T06:00:00Z",
+      "durum": "bekliyor"
+    }
+  ],
+  "ilaclar": [
+    {"ad": "Concor 5 mg Tablet", "doz": "1x1 tablet", "yol": "po", "tip": "duzenli", "saatler": ["08:00"]},
+    {"ad": "Lasix 40 mg", "doz": "2x1 ampul", "yol": "iv", "tip": "duzenli", "saatler": ["08:00", "16:00"]},
+    {"ad": "Coraspin 100 mg", "doz": "1x1 tablet", "yol": "po", "tip": "duzenli", "saatler": ["12:00"]},
+    {"ad": "Clexane 0.6 mL", "doz": "1x1 enjeksiyon", "yol": "sc", "tip": "duzenli", "saatler": ["20:00"]},
+    {"ad": "Dilatrend 25 mg", "doz": "Gerektiğinde (TA >160)", "yol": "po", "tip": "prn"}
+  ],
+  "notlar": [
+    {"id": "N-24092-2", "yazar": "Dr. Ali Kaya", "tip": "muayene", "zaman": "2026-06-02T08:50:00Z", "metin": "Troponin pozitif, EKG'de inferior ST değişikliği. AKS ön tanısıyla kardiyoloji yatışı planlandı."},
+    {"id": "N-24092-1", "yazar": "Hem. Elif Demir", "tip": "hemsire", "zaman": "2026-06-02T04:10:00Z", "metin": "Göğüs ağrısı tarifliyor, monitörize edildi. Oksijen 2 L/dk başlandı."}
+  ]
+}

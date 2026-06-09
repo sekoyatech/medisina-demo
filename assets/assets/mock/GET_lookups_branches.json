@@ -1,0 +1,12 @@
+[
+  { "kod": "DAH", "ad": "Dahiliye", "ikon": "stethoscope" },
+  { "kod": "KAR", "ad": "Kardiyoloji", "ikon": "heart" },
+  { "kod": "ORT", "ad": "Ortopedi", "ikon": "bone" },
+  { "kod": "COC", "ad": "Çocuk", "ikon": "baby" },
+  { "kod": "KAD", "ad": "Kadın Doğum", "ikon": "female" },
+  { "kod": "GOZ", "ad": "Göz", "ikon": "eye" },
+  { "kod": "KBB", "ad": "KBB", "ikon": "ear" },
+  { "kod": "DER", "ad": "Dermatoloji", "ikon": "skin" },
+  { "kod": "ACI", "ad": "Acil", "ikon": "ambulance" },
+  { "kod": "NUR", "ad": "Nöroloji", "ikon": "brain" }
+]

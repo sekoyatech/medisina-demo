@@ -1,0 +1,16 @@
+{
+  "data": [
+    { "id": "N-5012", "tip": "sonuc", "baslik": "Lab sonucu hazır", "metin": "Mehmet Demir · Lipid Profili", "zaman": "2026-06-06T11:10:00Z", "okundu": false },
+    { "id": "N-5011", "tip": "konsult", "baslik": "Konsültasyon yanıtı", "metin": "Kardiyoloji · Ayşe Yılmaz", "zaman": "2026-06-06T10:40:00Z", "okundu": true },
+    { "id": "N-5010", "tip": "yatis", "baslik": "Yatış kararı onayı", "metin": "Hasan Çelik · Dahiliye servisi", "zaman": "2026-06-06T10:15:00Z", "okundu": false },
+    { "id": "N-5009", "tip": "randevu", "baslik": "Yeni randevu", "metin": "Fatma Şahin · 11:30 kontrol", "zaman": "2026-06-06T09:55:00Z", "okundu": false },
+    { "id": "N-5008", "tip": "recete", "baslik": "e-Reçete onayı bekliyor", "metin": "Ali Korkmaz · Augmentin 1000 mg", "zaman": "2026-06-06T09:30:00Z", "okundu": true },
+    { "id": "N-5007", "tip": "mar", "baslik": "İlaç zamanı", "metin": "Ayşe Yılmaz · Parol 500 mg · 16:00", "zaman": "2026-06-06T09:00:00Z", "okundu": false },
+    { "id": "N-5006", "tip": "vital", "baslik": "Kritik vital", "metin": "Burak Yıldız · SpO₂ %88", "zaman": "2026-06-06T08:45:00Z", "okundu": false },
+    { "id": "N-5005", "tip": "order", "baslik": "Yeni order", "metin": "Mehmet Demir · Batın BT istemi", "zaman": "2026-06-05T18:20:00Z", "okundu": true },
+    { "id": "N-5004", "tip": "cagri", "baslik": "Hemşire çağrısı", "metin": "Oda 305-B · ağrı şikayeti", "zaman": "2026-06-05T16:05:00Z", "okundu": false }
+  ],
+  "page": 0,
+  "size": 20,
+  "total": 9
+}

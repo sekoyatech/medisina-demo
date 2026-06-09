@@ -1,0 +1,18 @@
+{
+  "ilaclar": [
+    {"kod": "8699999999911", "ad": "Parol 500 mg Tablet", "form": "Tablet", "grup": "Analjezik"},
+    {"kod": "8699999999912", "ad": "Augmentin 1 g Tablet", "form": "Tablet", "grup": "Antibiyotik"},
+    {"kod": "8699999999913", "ad": "Nurofen 400 mg Tablet", "form": "Tablet", "grup": "NSAID"},
+    {"kod": "8699999999914", "ad": "Aerius 5 mg Tablet", "form": "Tablet", "grup": "Antihistaminik"},
+    {"kod": "8699999999915", "ad": "Cipro 500 mg Tablet", "form": "Tablet", "grup": "Antibiyotik"},
+    {"kod": "8699999999916", "ad": "Ventolin İnhaler 100 mcg", "form": "İnhaler", "grup": "Bronkodilatör"},
+    {"kod": "8699999999917", "ad": "Concor 5 mg Tablet", "form": "Tablet", "grup": "Beta bloker"},
+    {"kod": "8699999999918", "ad": "Glucophage 1000 mg Tablet", "form": "Tablet", "grup": "Antidiyabetik"},
+    {"kod": "8699999999919", "ad": "Lipitor 20 mg Tablet", "form": "Tablet", "grup": "Statin"},
+    {"kod": "8699999999920", "ad": "Nexium 40 mg Tablet", "form": "Tablet", "grup": "PPI"},
+    {"kod": "8699999999923", "ad": "Xanax 0.5 mg Tablet", "form": "Tablet", "grup": "Anksiyolitik"},
+    {"kod": "8699999999924", "ad": "Cipralex 10 mg Tablet", "form": "Tablet", "grup": "Antidepresan"}
+  ],
+  "kullanimlar": ["1x1", "2x1", "3x1", "1x2", "Gerektiğinde", "Tok karna", "Aç karna"],
+  "sureler": ["3 gün", "5 gün", "7 gün", "10 gün", "14 gün", "1 ay", "3 ay"]
+}

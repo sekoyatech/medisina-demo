@@ -1,0 +1,81 @@
+{
+  "id": "P-24091",
+  "tc": "1234*****12",
+  "ad": "Ayşe Yılmaz",
+  "cinsiyet": "K",
+  "yas": 41,
+  "durum": "bekliyor",
+  "oncelik": "normal",
+  "brans": "Dahiliye",
+  "kanGrubu": "A Rh+",
+  "alerjiler": ["Penisilin"],
+  "sonVital": {"olcumZamani": "2026-06-02T09:10:00Z", "ta": "126/80", "nabiz": 76, "ates": 36.8, "sat": 98, "solunum": 16},
+  "tanilar": [
+    {"kod": "J06.9", "ad": "Akut üst solunum yolu enfeksiyonu"},
+    {"kod": "R50.9", "ad": "Ateş, tanımlanmamış"}
+  ],
+  "vitalGecmisi": [
+    {"olcumZamani": "2026-06-02T09:10:00Z", "ta": "126/80", "nabiz": 76, "ates": 36.8, "sat": 98, "solunum": 16},
+    {"olcumZamani": "2026-06-02T05:00:00Z", "ta": "122/78", "nabiz": 72, "ates": 37.4, "sat": 97, "solunum": 17},
+    {"olcumZamani": "2026-06-02T01:00:00Z", "ta": "118/76", "nabiz": 70, "ates": 38.1, "sat": 97, "solunum": 18}
+  ],
+  "tetkikler": [
+    {
+      "ad": "Tam Kan Sayımı",
+      "tip": "lab",
+      "istemZamani": "2026-06-02T08:30:00Z",
+      "durum": "sonuclandi",
+      "satirlar": [
+        {"parametre": "WBC", "deger": "12.4", "birim": "10³/µL", "referans": "4.0–10.5", "bayrak": "H"},
+        {"parametre": "Hemoglobin", "deger": "13.8", "birim": "g/dL", "referans": "12.0–16.0", "bayrak": ""},
+        {"parametre": "Hematokrit", "deger": "41", "birim": "%", "referans": "37–47", "bayrak": ""},
+        {"parametre": "Trombosit", "deger": "95", "birim": "10³/µL", "referans": "150–400", "bayrak": "L"}
+      ]
+    },
+    {
+      "ad": "Biyokimya Paneli",
+      "tip": "lab",
+      "istemZamani": "2026-06-02T08:30:00Z",
+      "durum": "sonuclandi",
+      "satirlar": [
+        {"parametre": "Glukoz (açlık)", "deger": "142", "birim": "mg/dL", "referans": "70–100", "bayrak": "H"},
+        {"parametre": "Üre", "deger": "32", "birim": "mg/dL", "referans": "17–43", "bayrak": ""},
+        {"parametre": "Kreatinin", "deger": "0.9", "birim": "mg/dL", "referans": "0.6–1.2", "bayrak": ""},
+        {"parametre": "ALT", "deger": "28", "birim": "U/L", "referans": "0–41", "bayrak": ""},
+        {"parametre": "Sodyum", "deger": "138", "birim": "mmol/L", "referans": "136–145", "bayrak": ""}
+      ]
+    },
+    {
+      "ad": "Akciğer Grafisi (PA)",
+      "tip": "radyoloji",
+      "istemZamani": "2026-06-02T07:50:00Z",
+      "durum": "sonuclandi",
+      "rapor": "Her iki akciğer parankimi doğal. Sinüsler açık, kostofrenik açılar serbest. Kalp gölgesi normal sınırlarda. Aktif infiltrasyon izlenmedi."
+    },
+    {
+      "ad": "EKG",
+      "tip": "kardiyoloji",
+      "istemZamani": "2026-06-02T07:40:00Z",
+      "durum": "sonuclandi",
+      "rapor": "Normal sinüs ritmi. Hız 78/dk. Akslar normal. ST-T değişikliği yok, patolojik Q dalgası saptanmadı."
+    },
+    {
+      "ad": "CRP",
+      "tip": "lab",
+      "istemZamani": "2026-06-02T09:05:00Z",
+      "durum": "bekliyor"
+    }
+  ],
+  "ilaclar": [
+    {"ad": "Parol 500 mg Tablet", "doz": "3x1 tablet", "yol": "po", "tip": "duzenli", "saatler": ["08:00", "16:00", "24:00"]},
+    {"ad": "Augmentin 1 g Tablet", "doz": "2x1 tablet", "yol": "po", "tip": "duzenli", "saatler": ["08:00", "20:00"]},
+    {"ad": "Serum Fizyolojik %0.9", "doz": "1000 mL / 24 saat", "yol": "iv", "tip": "infuzyon", "saatler": ["08:00", "20:00"]},
+    {"ad": "Pantpas 40 mg", "doz": "1x1 ampul", "yol": "iv", "tip": "duzenli", "saatler": ["08:00"]},
+    {"ad": "Novalgin 1 g", "doz": "Gerektiğinde (ateş >38.5)", "yol": "iv", "tip": "prn"}
+  ],
+  "notlar": [
+    {"id": "N-24091-3", "yazar": "Dr. Ali Kaya", "tip": "muayene", "zaman": "2026-06-02T09:15:00Z", "metin": "Genel durum iyi, ateş gerileme eğiliminde. Antibiyoterapiye devam. Yarın kontrol kan sayımı planlandı."},
+    {"id": "N-24091-2", "yazar": "Hem. Elif Demir", "tip": "hemsire", "zaman": "2026-06-02T06:05:00Z", "metin": "Sabah vizit: TA 122/78, ateş 37.4°C. Oral alımı iyi, ağrı VAS 3. Damar yolu açık, sorunsuz."},
+    {"id": "N-24091-1", "yazar": "Dr. Selma Erdem", "tip": "konsultasyon", "zaman": "2026-06-01T16:30:00Z", "metin": "Göğüs hastalıkları konsültasyonu: akciğer grafisi doğal, ek tetkik gerekmez. Mevcut tedavi uygun."}
+  ]
+}

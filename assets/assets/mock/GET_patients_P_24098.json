@@ -1,0 +1,20 @@
+{
+  "id": "P-24098",
+  "tc": "8877*****90",
+  "ad": "Ali Aydın",
+  "cinsiyet": "E",
+  "yas": 31,
+  "durum": "yatis",
+  "oncelik": "normal",
+  "brans": "KBB",
+  "kanGrubu": "A Rh+",
+  "alerjiler": [],
+  "sonVital": {"olcumZamani": "2026-06-02T10:40:00Z", "ta": "120/76", "nabiz": 74, "ates": 37.1, "sat": 98, "solunum": 16},
+  "tanilar": [
+    {"kod": "H66.9", "ad": "Otitis media, tanımlanmamış"}
+  ],
+  "vitalGecmisi": [
+    {"olcumZamani": "2026-06-02T10:40:00Z", "ta": "120/76", "nabiz": 74, "ates": 37.1, "sat": 98, "solunum": 16},
+    {"olcumZamani": "2026-06-02T06:40:00Z", "ta": "118/74", "nabiz": 72, "ates": 37.3, "sat": 98, "solunum": 17}
+  ]
+}

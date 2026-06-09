@@ -1,0 +1,28 @@
+{
+  "depolar": [
+    {"kod": "ANA", "ad": "Ana Eczane Deposu"},
+    {"kod": "POL", "ad": "Poliklinik Deposu"},
+    {"kod": "ACI", "ad": "Acil Servis Deposu"},
+    {"kod": "YAT", "ad": "Yatış Servisi Deposu"},
+    {"kod": "AME", "ad": "Ameliyathane Deposu"}
+  ],
+  "malzemeler": [
+    {"kod": "S-001", "ad": "Steril Pansuman Seti", "birim": "Adet", "grup": "Pansuman"},
+    {"kod": "S-002", "ad": "Gazlı Bez 10x10 cm", "birim": "Paket", "grup": "Pansuman"},
+    {"kod": "S-003", "ad": "Enjektör 5 ml", "birim": "Adet", "grup": "Enjeksiyon"},
+    {"kod": "S-004", "ad": "Enjektör 10 ml", "birim": "Adet", "grup": "Enjeksiyon"},
+    {"kod": "S-005", "ad": "IV Kanül 20G", "birim": "Adet", "grup": "İnfüzyon"},
+    {"kod": "S-006", "ad": "Serum Seti", "birim": "Adet", "grup": "İnfüzyon"},
+    {"kod": "S-007", "ad": "Cerrahi Eldiven (Steril) 7.5", "birim": "Çift", "grup": "Eldiven"},
+    {"kod": "S-008", "ad": "Maske N95", "birim": "Adet", "grup": "KKE"},
+    {"kod": "S-009", "ad": "Sonda Foley 16F", "birim": "Adet", "grup": "Sonda"},
+    {"kod": "S-010", "ad": "Flaster Hipoalerjenik", "birim": "Rulo", "grup": "Pansuman"}
+  ],
+  "stoklar": {
+    "ANA": {"S-001": 240, "S-002": 1200, "S-003": 800, "S-004": 600, "S-005": 420, "S-006": 320, "S-007": 540, "S-008": 880, "S-009": 110, "S-010": 160},
+    "POL": {"S-001": 40, "S-002": 220, "S-003": 180, "S-005": 70, "S-010": 30},
+    "ACI": {"S-001": 60, "S-003": 240, "S-004": 180, "S-005": 140, "S-006": 120, "S-007": 80, "S-008": 60},
+    "YAT": {"S-002": 320, "S-006": 110, "S-009": 40, "S-010": 50},
+    "AME": {"S-001": 30, "S-007": 180, "S-008": 60}
+  }
+}

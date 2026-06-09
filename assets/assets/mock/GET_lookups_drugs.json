@@ -1,0 +1,14 @@
+[
+  { "barkod": "8699999999911", "ad": "Parol 500 mg Tablet", "form": "tablet", "grup": "Analjezik" },
+  { "barkod": "8699999999928", "ad": "Ventolin İnhaler 100 mcg", "form": "inhaler", "grup": "Bronkodilatör" },
+  { "barkod": "8699999999935", "ad": "Augmentin 1000 mg", "form": "sase", "grup": "Antibiyotik" },
+  { "barkod": "8699999999942", "ad": "Majezik 100 mg Tablet", "form": "tablet", "grup": "NSAID" },
+  { "barkod": "8699999999959", "ad": "Aerius 5 mg Tablet", "form": "tablet", "grup": "Antihistaminik" },
+  { "barkod": "8699999999966", "ad": "Beloc 50 mg Tablet", "form": "tablet", "grup": "Beta bloker" },
+  { "barkod": "8699999999973", "ad": "Glucophage 1000 mg", "form": "tablet", "grup": "Antidiyabetik" },
+  { "barkod": "8699999999980", "ad": "Lipitor 20 mg Tablet", "form": "tablet", "grup": "Statin" },
+  { "barkod": "8699999999997", "ad": "Nexium 40 mg Tablet", "form": "tablet", "grup": "PPI" },
+  { "barkod": "8699999990019", "ad": "Euthyrox 50 mcg Tablet", "form": "tablet", "grup": "Tiroid" },
+  { "barkod": "8699999990033", "ad": "Cipralex 10 mg Tablet", "form": "tablet", "grup": "Antidepresan" },
+  { "barkod": "8699999990040", "ad": "Theraflu Toz", "form": "sase", "grup": "Soğuk algınlığı" }
+]

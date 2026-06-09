@@ -1,0 +1,26 @@
+{
+  "id": "R-5001",
+  "patientId": "P-24091",
+  "ad": "Tam Kan Sayımı",
+  "tip": "lab",
+  "durum": "sonuclandi",
+  "istemZamani": "2026-06-02T08:30:00Z",
+  "cihaz": "Sysmex XN-1000",
+  "teknisyen": "Uz. Dr. Hatice Yılmaz",
+  "yorum": "Lenfosit oranı hafif düşük. Klinik korelasyon önerilir. 1 hafta sonra kontrol uygun olabilir.",
+  "gorundu": false,
+  "satirlar": [
+    {"parametre": "WBC", "deger": "12.4", "birim": "10³/µL", "referans": "4.0–10.5", "bayrak": "H"},
+    {"parametre": "Hemoglobin", "deger": "13.8", "birim": "g/dL", "referans": "12.0–16.0", "bayrak": ""},
+    {"parametre": "Hematokrit", "deger": "41.2", "birim": "%", "referans": "36–46", "bayrak": ""},
+    {"parametre": "Trombosit", "deger": "95", "birim": "10³/µL", "referans": "150–400", "bayrak": "L"},
+    {"parametre": "Nötrofil", "deger": "78", "birim": "%", "referans": "40–70", "bayrak": "H"},
+    {"parametre": "Lenfosit", "deger": "14", "birim": "%", "referans": "20–45", "bayrak": "L"}
+  ],
+  "trend": [
+    {"etiket": "12.05", "deger": 8.2},
+    {"etiket": "19.05", "deger": 10.6},
+    {"etiket": "26.05", "deger": 11.1},
+    {"etiket": "02.06", "deger": 12.4}
+  ]
+}

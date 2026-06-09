@@ -1,0 +1,16 @@
+{
+  "data": [
+    {"id": "R-5001", "patientId": "P-24091", "hastaAd": "Ayşe Yılmaz", "ad": "Tam Kan Sayımı", "tip": "lab", "istemZamani": "2026-06-02T08:30:00Z", "durum": "sonuclandi", "anormal": true},
+    {"id": "R-5002", "patientId": "P-24092", "hastaAd": "Mehmet Demir", "ad": "Kardiyak Belirteçler", "tip": "lab", "istemZamani": "2026-06-02T05:30:00Z", "durum": "sonuclandi", "anormal": true},
+    {"id": "R-5003", "patientId": "P-24092", "hastaAd": "Mehmet Demir", "ad": "Ekokardiyografi", "tip": "kardiyoloji", "istemZamani": "2026-06-02T04:10:00Z", "durum": "sonuclandi"},
+    {"id": "R-5004", "patientId": "P-24091", "hastaAd": "Ayşe Yılmaz", "ad": "Akciğer Grafisi (PA)", "tip": "radyoloji", "istemZamani": "2026-06-02T07:50:00Z", "durum": "sonuclandi"},
+    {"id": "R-5005", "patientId": "P-24094", "hastaAd": "Hasan Çelik", "ad": "Gastroskopik Biyopsi", "tip": "patoloji", "istemZamani": "2026-05-28T11:00:00Z", "durum": "sonuclandi"},
+    {"id": "R-5006", "patientId": "P-24100", "hastaAd": "Burak Yıldız", "ad": "Arteriyel Kan Gazı", "tip": "lab", "istemZamani": "2026-06-02T11:40:00Z", "durum": "sonuclandi", "anormal": true},
+    {"id": "R-5007", "patientId": "P-24091", "hastaAd": "Ayşe Yılmaz", "ad": "CRP", "tip": "lab", "istemZamani": "2026-06-02T09:05:00Z", "durum": "bekliyor"},
+    {"id": "R-5008", "patientId": "P-24100", "hastaAd": "Burak Yıldız", "ad": "Batın BT", "tip": "radyoloji", "istemZamani": "2026-06-02T11:50:00Z", "durum": "bekliyor"},
+    {"id": "R-5009", "patientId": "P-24093", "hastaAd": "Zeynep Kaya", "ad": "İdrar Kültürü", "tip": "lab", "istemZamani": "2026-06-02T06:20:00Z", "durum": "bekliyor"}
+  ],
+  "page": 0,
+  "size": 20,
+  "total": 9
+}

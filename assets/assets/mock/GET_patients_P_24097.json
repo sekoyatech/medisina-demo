@@ -1,0 +1,21 @@
+{
+  "id": "P-24097",
+  "tc": "4455*****29",
+  "ad": "Fatma Öztürk",
+  "cinsiyet": "K",
+  "yas": 70,
+  "durum": "muayenede",
+  "oncelik": "yuksek",
+  "brans": "Göz",
+  "kanGrubu": "B Rh+",
+  "alerjiler": ["İyot"],
+  "sonVital": {"olcumZamani": "2026-06-02T08:55:00Z", "ta": "138/82", "nabiz": 80, "ates": 36.7, "sat": 97, "solunum": 18},
+  "tanilar": [
+    {"kod": "H10.9", "ad": "Konjonktivit, tanımlanmamış"}
+  ],
+  "vitalGecmisi": [
+    {"olcumZamani": "2026-06-02T08:55:00Z", "ta": "138/82", "nabiz": 80, "ates": 36.7, "sat": 97, "solunum": 18},
+    {"olcumZamani": "2026-06-02T04:55:00Z", "ta": "142/85", "nabiz": 84, "ates": 36.8, "sat": 96, "solunum": 18},
+    {"olcumZamani": "2026-06-02T00:55:00Z", "ta": "136/80", "nabiz": 78, "ates": 36.6, "sat": 97, "solunum": 17}
+  ]
+}

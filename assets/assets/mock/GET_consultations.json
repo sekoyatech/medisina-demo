@@ -1,0 +1,12 @@
+{
+  "data": [
+    {"id": "K-1", "hasta": "Mehmet Demir", "bolum": "Kardiyoloji → Endokrin", "neden": "Tip 2 DM regülasyonu, insülin ihtiyacı değerlendirmesi", "durum": "bekliyor", "aciliyet": "rutin", "zaman": "12 dk önce", "okundu": false},
+    {"id": "K-2", "hasta": "Burak Yıldız", "bolum": "Acil → Genel Cerrahi", "neden": "Akut batın şüphesi, cerrahi değerlendirme", "durum": "bekliyor", "aciliyet": "stat", "zaman": "28 dk önce", "okundu": false},
+    {"id": "K-3", "hasta": "Hasan Çelik", "bolum": "Dahiliye → Gastroenteroloji", "neden": "Kronik gastrit, endoskopi planı", "durum": "yanitlandi", "aciliyet": "rutin", "zaman": "1 saat önce", "okundu": true},
+    {"id": "K-4", "hasta": "Zeynep Kaya", "bolum": "Kadın Doğum → Üroloji", "neden": "Tekrarlayan idrar yolu enfeksiyonu", "durum": "yanitlandi", "aciliyet": "acil", "zaman": "2 saat önce", "okundu": true},
+    {"id": "K-5", "hasta": "Ayşe Yılmaz", "bolum": "Dahiliye → Nöroloji", "neden": "Baş ağrısı etiyolojisi, görüntüleme önerisi", "durum": "bekliyor", "aciliyet": "acil", "zaman": "3 saat önce", "okundu": true}
+  ],
+  "page": 0,
+  "size": 20,
+  "total": 5
+}

@@ -1,0 +1,11 @@
+{
+  "id": "R-5004",
+  "patientId": "P-24091",
+  "ad": "Akciğer Grafisi (PA)",
+  "tip": "radyoloji",
+  "durum": "sonuclandi",
+  "istemZamani": "2026-06-02T07:50:00Z",
+  "teknisyen": "Dr. Radyolog Ömer Yıldız",
+  "gorundu": false,
+  "rapor": "Her iki akciğer parankimi doğal. Aktif infiltrasyon izlenmedi. Kardiyotorasik oran normal sınırlarda. Kostofrenik sinüsler açık."
+}

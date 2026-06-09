@@ -1,0 +1,16 @@
+{
+  "hastaId": "P-24091",
+  "hastaAd": "Ayşe Yılmaz",
+  "brans": "Dahiliye",
+  "yatisSuresi": "3 gün",
+  "toplamTutar": 2940,
+  "sgkKatkisi": 2058,
+  "hastaPayi": 882,
+  "adimlar": [
+    {"etiket": "Tıbbi onay (doktor)", "tamam": true},
+    {"etiket": "Vezne tahsilatı", "tamam": true},
+    {"etiket": "Eczane teslimat", "tamam": true},
+    {"etiket": "Yatak boşaltma", "tamam": false},
+    {"etiket": "Çıkış raporu", "tamam": true}
+  ]
+}

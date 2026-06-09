@@ -1,0 +1,22 @@
+{
+  "id": "R-0000",
+  "patientId": "P-24091",
+  "ad": "Tetkik Sonucu",
+  "tip": "lab",
+  "durum": "sonuclandi",
+  "istemZamani": "2026-06-02T09:00:00Z",
+  "cihaz": "Roche Cobas",
+  "teknisyen": "Lab. Tek. Selin Aydın",
+  "yorum": "Değerler büyük ölçüde referans aralığında.",
+  "gorundu": false,
+  "satirlar": [
+    {"parametre": "Glukoz", "deger": "142", "birim": "mg/dL", "referans": "70–100", "bayrak": "H"},
+    {"parametre": "Üre", "deger": "30", "birim": "mg/dL", "referans": "17–43", "bayrak": ""},
+    {"parametre": "Kreatinin", "deger": "0.9", "birim": "mg/dL", "referans": "0.6–1.2", "bayrak": ""}
+  ],
+  "trend": [
+    {"etiket": "19.05", "deger": 130},
+    {"etiket": "26.05", "deger": 138},
+    {"etiket": "02.06", "deger": 142}
+  ]
+}
